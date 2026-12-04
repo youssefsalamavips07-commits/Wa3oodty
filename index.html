@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wa3oodty ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شاشة الدخول -->
+    <section id="login-screen" class="screen">
+        <div class="login-card">
+            <div class="login-heart">❤️</div>
+            <h1>Wa3oodty</h1>
+            <p>في مفاجأة صغيرة مستنياكي يا وعودتي</p>
+
+            <input type="text" id="username"
+                placeholder="اسمك الجميل..." autocomplete="off">
+
+            <input type="password" id="password"
+                placeholder="كلمة السر...">
+
+            <button id="login-btn">افتحي قلبي ❤️</button>
+            <p id="error-message"></p>
+            <small>Made with Love 🍊</small>
+        </div>
+    </section>
+
+    <!-- شاشة المفاجأة -->
+    <section id="love-screen" class="screen hidden">
+        <div id="heart-container">
+            <div id="big-heart">❤️</div>
+        </div>
+
+        <h1 id="love-title" class="hidden">
+            بحبك يا وعودتي ❤️
+        </h1>
+
+        <div id="message-container" class="hidden">
+            <div class="letter">
+                <h2>إلى وعودتي 🍊</h2>
+                <p id="love-message"></p>
+            </div>
+        </div>
+
+        <button id="quiz-start" class="hidden">
+            يلا نلعب اختبار الحب؟ 💕
+        </button>
+    </section>
+
+    <!-- الاختبار -->
+    <section id="quiz-screen" class="screen hidden">
+        <div class="quiz-card">
+            <h1>اختبار حب وعودتي ❤️</h1>
+            <p id="question-number"></p>
+            <h2 id="question-text"></h2>
+            <div id="answers"></div>
+            <p id="quiz-progress"></p>
+        </div>
+    </section>
+
+    <!-- النتيجة والإجابات -->
+    <section id="result-screen" class="screen hidden">
+        <div class="result-card">
+            <h1>خلصتي الاختبار يا وعودتي ❤️</h1>
+
+            <h2 id="final-score"></h2>
+
+            <p class="result-message">
+                كل إجابة منك غالية عند برتقالتك 🍊
+            </p>
+
+            <div id="answer-summary">
+                <h2>إجاباتك العشرة ❤️</h2>
+                <div id="answers-review"></div>
+            </div>
+
+            <button id="download-answers">
+                <span>📥</span> تحميل إجابات الاختبار
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

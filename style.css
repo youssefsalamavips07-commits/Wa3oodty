@@ -1,0 +1,363 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: #100713;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at 50% 40%, #48152f 0%, transparent 45%),
+        linear-gradient(135deg, #100713, #210b20, #100713);
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGIN */
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 45px 30px;
+    text-align: center;
+    border: 1px solid #ff75ad55;
+    border-radius: 25px;
+    background: #ffffff0b;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 50px #ff247c22;
+    animation: appear 1s ease;
+}
+
+.login-heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+    margin-bottom: 10px;
+}
+
+.login-card h1 {
+    font-size: 38px;
+    color: #ff77ae;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    color: #e8b6cc;
+    margin-bottom: 25px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ff75ad55;
+    border-radius: 12px;
+    outline: none;
+    background: #ffffff10;
+    color: white;
+    font-family: inherit;
+    text-align: center;
+    font-size: 16px;
+}
+
+.login-card input::placeholder {
+    color: #d5a2ba;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #ff3985, #c2185b);
+    border-radius: 12px;
+    padding: 14px 25px;
+    box-shadow: 0 5px 25px #ff398555;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 35px #ff398588;
+}
+
+#login-btn {
+    width: 100%;
+}
+
+#error-message {
+    color: #ff829e;
+    margin-top: 15px;
+    min-height: 25px;
+}
+
+.login-card small {
+    display: block;
+    color: #b77a96;
+    margin-top: 20px;
+}
+
+
+/* HEART */
+
+#love-screen {
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+#heart-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 220px;
+}
+
+#big-heart {
+    font-size: 120px;
+    filter: drop-shadow(0 0 25px #ff175f);
+    animation: heartbeat 1s infinite;
+}
+
+.explode {
+    animation: explode 0.8s forwards !important;
+}
+
+.small-heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 20;
+    font-size: 25px;
+    animation: fly 2.5s ease-out forwards;
+}
+
+#love-title {
+    color: #ff80b5;
+    font-size: clamp(25px, 5vw, 45px);
+    text-align: center;
+    margin: 20px;
+    animation: appear 1.5s ease;
+}
+
+/* LETTER */
+
+#message-container {
+    width: 100%;
+    max-width: 750px;
+    animation: appear 1.5s ease;
+}
+
+.letter {
+    background: #ffffff0d;
+    border: 1px solid #ff77ae66;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 0 40px #ff247c22;
+    backdrop-filter: blur(15px);
+    line-height: 2.2;
+    text-align: center;
+}
+
+.letter h2 {
+    color: #ff80b5;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+#love-message {
+    color: #ffe5ef;
+    white-space: pre-line;
+    font-size: 17px;
+}
+
+#quiz-start {
+    margin-top: 25px;
+}
+
+/* QUIZ */
+
+.quiz-card,
+.result-card {
+    width: 100%;
+    max-width: 700px;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    background: #ffffff0d;
+    border: 1px solid #ff77ae55;
+    box-shadow: 0 0 40px #ff247c22;
+}
+
+.quiz-card h1,
+.result-card h1 {
+    color: #ff80b5;
+    margin-bottom: 25px;
+}
+
+#question-number {
+    color: #ff9ac4;
+    margin-bottom: 15px;
+}
+
+#question-text {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+#answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-btn {
+    width: 100%;
+    background: #ffffff12;
+    border: 1px solid #ff75ad66;
+    box-shadow: none;
+}
+
+.answer-btn:hover {
+    background: #d62970;
+}
+
+#quiz-progress {
+    margin-top: 20px;
+    color: #dba7bd;
+}
+
+/* RESULTS */
+
+.result-card h2 {
+    color: #ff9ac4;
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.result-message {
+    color: #f5d5e4;
+    margin-bottom: 25px;
+}
+
+#answer-summary {
+    text-align: right;
+    margin: 30px 0;
+}
+
+#answer-summary h2 {
+    text-align: center;
+}
+
+.review-item {
+    background: #ffffff0d;
+    border: 1px solid #ff75ad44;
+    border-radius: 13px;
+    padding: 16px;
+    margin-bottom: 13px;
+    line-height: 2;
+}
+
+.review-item h3 {
+    color: #ff9ac4;
+    font-size: 16px;
+}
+
+.review-item p {
+    color: #fff0f6;
+    font-size: 15px;
+}
+
+#download-answers {
+    width: 100%;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #ff3985, #c2185b);
+}
+
+/* ANIMATIONS */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(5);
+        opacity: 0;
+    }
+}
+
+@keyframes fly {
+    0% {
+        transform: translate(0, 0) scale(0.5) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x), var(--y)) scale(1.5) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .letter {
+        padding: 22px;
+    }
+
+    #love-message {
+        font-size: 15px;
+    }
+
+    .quiz-card,
+    .result-card {
+        padding: 25px 18px;
+    }
+
+    #question-text {
+        font-size: 19px;
+    }
+
+    .music-button {
+        bottom: 12px;
+        left: 12px;
+    }
+}
